@@ -4,9 +4,10 @@
 #include <windows.h>
 
 int main(){
+	//Biblioteca para a leitura de caracteres especiais
 	SetConsoleOutputCP(65001);
 	SetConsoleCP(65001);
-	
+	//Declaração de variáveis e entrada de dados
 	int selecao;
 	float base = 0, altura = 0, area_triangulo = 0;
 	float lado, area_quadrado = 0;
@@ -14,6 +15,7 @@ int main(){
 	float base_maior, base_menor, altura_trap, area_trapezio = 0;
 	float base_ret, altura_ret, area_retangulo = 0;
 	float diag_maior, diag_menor, area_losango = 0;
+	//Menu de escolha da figura geométrica desejada
 	printf("Escolha qual a figura geométrica desejada para calcular.\n");
 	printf("1 - Triângulo\n");
 	printf("2 - Quadrado\n");
@@ -22,6 +24,7 @@ int main(){
 	printf("5 - Retângulo\n");
 	printf("6 - Losango\n");
 	scanf("%d", &selecao);
+	//Condicional para a execução do cálculo a partir da escolha realizada no menu
 	if (selecao == 1){
 		printf("Você escolheu calcular a área do Triângulo!\n");
 		printf("--------------------------------------------\n");

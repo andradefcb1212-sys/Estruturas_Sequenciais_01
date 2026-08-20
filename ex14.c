@@ -12,3 +12,4 @@ int main(){
 //Saída de dados
   printf("Você tem atualmente %d g, e caso engorde 5%, terá: %d g", gramas, novo_peso);
 	return 0;
+}

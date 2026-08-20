@@ -2,12 +2,14 @@
 #include <windows.h>
 
 int main(){
+    //Biblioteca para leitura de caracteres especiais
     SetConsoleOutputCP(65001);
     SetConsoleCP(65001);
-
+    //Declaração de variáveis e entrada de dados
     int numero;
     printf("Digite o número desejado para a tabuada: ");
     scanf("%d", &numero);
+    //Processamento e Saída de Dados
     printf("-----------------");
     printf("\nTabuada do número %d\n", numero);
     printf("%d x 1 = %d\n", numero, numero * 1);
