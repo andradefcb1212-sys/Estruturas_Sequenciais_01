@@ -1,7 +1,12 @@
 #include <stdio.h>
 #include <math.h>
+#define M_PI 3.14
+#include <windows.h>
 
 int main(){
+	SetConsoleOutputCP(65001);
+	SetConsoleCP(65001);
+	
 	int selecao;
 	float base = 0, altura = 0, area_triangulo = 0;
 	float lado, area_quadrado = 0;
